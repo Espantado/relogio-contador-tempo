@@ -1,6 +1,6 @@
 # Relógio em Loop Infinito (struct de tempo)
 
-Projeto escrito em **linguagem C** (exercício da disciplina AP2-PC).
+Projeto escrito em **linguagem C**.
 
 ## O que o programa faz
 Um relógio que começa em `00:00:00` e conta segundos, minutos e horas
